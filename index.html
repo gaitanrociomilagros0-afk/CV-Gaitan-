@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Curriculum Vitae</title>
+
+    <link rel="stylesheet" href="bootstrap-5.3.8-dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+    <div class="container justify-content-center">
+
+        <!-- CONTENEDOR FLEX -->
+        <div class="d-flex align-items-center">
+
+            <!-- TÍTULO -->
+            <a class="navbar-brand me-4" href="#">Mi Curriculum Vitae</a>
+
+            <!-- MENÚ -->
+            <ul class="navbar-nav">
+                <li class="nav-item"><a class="nav-link" href="#perfil">Inicio</a></li>
+                <li class="nav-item"><a class="nav-link" href="#educacion">Educación</a></li>
+                <li class="nav-item"><a class="nav-link" href="#experiencia">Experiencia</a></li>
+                <li class="nav-item"><a class="nav-link" href="#contacto">Contacto</a></li>
+            </ul>
+
+        </div>
+
+    </div>
+</nav>
+<hr>
+<section id="perfil" class="container mt-4">
+    <div class="row align-items-center">
+
+        <div class="col-md-4 text-center">
+            <img src="ActividadCurriculum.jpeg" 
+                 class="img-fluid" 
+                 width="150" 
+                 height="150"
+                 style="object-fit: cover;"
+                 alt="Foto de perfil">
+        </div>
+
+        <div class="col-md-8">
+            <h1>Rocío Milagros Gaitán</h1>
+            <p>Email: rociomilagrosgaitann@email.com</p>
+            <p>Teléfono: 3562-542534</p>
+            <p>Dirección: Brinkmann, Córdoba, Argentina</p>
+        </div>
+
+    </div>
+</section>
+<hr>
+<section id="educacion" class="container mt-4">
+    <h2>Educación</h2>
+
+    <div class="row">
+
+        <div class="col-md-4">
+            <div class="card mb-3">
+                <div class="card-body text-center">
+                    <h5>Tecnicatura en Programación Full Stack</h5>
+                    <p>Universidad Provincial de Córdoba</p>
+                    <p>Morteros, Córdoba</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="card mb-3">
+                <div class="card-body text-center">
+                    <h5>Bachiller en Economía y Administración</h5>
+                    <p>Instituto Manuel Belgrano</p>
+                    <p>Brinkmann, Córdoba</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="card mb-3">
+                <div class="card-body text-center">
+                    <h5>Educación Primaria</h5>
+                    <p>Escuela Manuel Belgrano</p>
+                    <p>Brinkmann, Córdoba</p>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</section>
+<hr>
+<section id="experiencia" class="container mt-4">
+    <h2>Experiencia Laboral</h2>
+
+    <div class="row">
+
+        <div class="col-md-4">
+            <div class="card mb-3">
+                <div class="card-body text-center">
+                    <h5>Atención al público</h5>
+                    <p>Centro Óptico Gaitán</p>
+                    <p>Agosto 2024 - Julio 2025</p>
+                    <ul class="list-unstyled">
+                        <li>Atención a clientes</li>
+                        <li>Manejo de caja</li>
+                        <li>Organización del local</li>
+                        <li>Limpieza</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="card mb-3">
+                <div class="card-body text-center">
+                    <h5>Atención al cliente</h5>
+                    <p>Comercio local</p>
+                    <p>Abril 2022 - Agosto 2023</p>
+                    <ul class="list-unstyled">
+                        <li>Asesoramiento</li>
+                        <li>Manejo de caja</li>
+                        <li>Control de stock</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="card mb-3">
+                <div class="card-body text-center">
+                    <h5>Asistente</h5>
+                    <p>Agosto 2023 - Presente</p>
+                    <p>Trabajo independiente</p>
+                    <ul class="list-unstyled">
+                        <li>Facturación</li>
+                        <li>Registros Contables</li>
+                        <li>Resolución de problemas</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</section>
+<hr>
+<section id="contacto" class="container mt-4">
+    <h2>Contacto</h2>
+
+    <form>
+        <div class="mb-3">
+            <label class="form-label">Nombre de la empresa</label>
+            <input type="text" class="form-control" placeholder="Ej: Empresa S.A." required>
+        </div>
+
+        <div class="mb-3">
+            <label class="form-label">Teléfono de contacto</label>
+            <input type="tel" class="form-control" placeholder="Ej: 3562..." required>
+        </div>
+
+        <div class="mb-3">
+            <label class="form-label">Correo electrónico</label>
+            <input type="email" class="form-control" placeholder="empresa@email.com" required>
+        </div>
+
+        <div class="mb-3">
+            <label class="form-label">Mensaje</label>
+            <textarea class="form-control" rows="4" placeholder="Escriba su mensaje..." required></textarea>
+        </div>
+
+        <button type="submit" class="btn btn-dark">Enviar Solicitud</button>
+    </form>
+</section>
+<hr>
+<footer class="text-center mt-4 p-3 bg-light">
+    <p>© 2026 - Rocío Milagros Gaitán</p>
+    <p>
+        <a href="mailto:rociomilagrosgaitann@gmail.com">Gmail</a> |
+        <a href="https://github.com/rociomilagrosgaitan73-stack" target="_blank">GitHub</a> |
+        <a href="https://www.instagram.com/rociogaitan._" target="_blank">Instagram</a>
+    </p>
+</footer>
+
+<script src="bootstrap-5.3.8-dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
+
